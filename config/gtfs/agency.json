@@ -1,5 +1,10 @@
 {
   "target_route_type_id": 3,
+  "other_known_route_type_ids": [
+    0,
+    1
+  ],
+  "other_known_route_type_ids_comment": "Subway & Tram agency module(s) released",
   "default_color": "ED1C24",
   "default_color_comment": "TTC red",
   "default_color_enabled": true,
