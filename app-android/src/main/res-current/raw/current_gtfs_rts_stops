@@ -7141,7 +7141,7 @@
 13476,'13476','Cedarvale Ave @ Stan Wadlow Pk',43.69831,-79.31638,2,46823601
 13477,'13477','Cedarvale Ave @ Stan Wadlow Pk',43.69834,-79.31622,2,46823602
 13478,'13478','3174 Bathurst St',43.72194,-79.43049,1,46823603
-13479,'13479','St Joseph''s Health Ctr @ 30 The Queensway',43.63944,-79.45080,2,46823604
+13479,'13479','St Joseph''S Health Ctr @ 30 The Queensway',43.63944,-79.45080,2,46823604
 13480,'13480','McCowan Rd @ 14Th Ave N',43.85023,-79.27967,1,46823626
 13482,'13482','Lk Shr Blvd W @ Thirty 9th St W',43.59282,-79.54122,1,46823628
 13483,'13483','Eastern Ave @ Knox Ave',43.66241,-79.32537,1,46823629
@@ -7353,11 +7353,11 @@
 14297,'14297','Barkdene Hls @ Larwood Blvd',43.71558,-79.23779,1,46851533
 14298,'14298','60 Richview Rd - Ukrainian Canadian Care Ctr',43.68420,-79.51903,1,46851534
 14299,'14299','123 La Rose Ave - St Demetrius Seniors Residence',43.68499,-79.52198,1,46851535
-14300,'14300','1500 Royal York Rd - Royal York Plz (Metro)',43.69118,-79.53089,1,46852208
+14300,'14300','1500 Royal York Rd - Royal York Plz / Metro',43.69118,-79.53089,1,46852208
 14301,'14301','250 Wincott Dr - Richview Sq Plz (Rexall)',43.67963,-79.54644,1,46852209
 14302,'14302','1540 Kipling Ave - Richview Residence - Kipling Bldg',43.68057,-79.55294,1,46852210
 14303,'14303','105 Clement Rd - Richview Residence - Clement Bldg',43.68074,-79.55363,1,46852211
-14304,'14304','201 Lloyd Mnr Rd - Lloyd Mnr Pl (Metro)',43.67503,-79.55599,1,46852212
+14304,'14304','201 Lloyd Mnr Rd - Lloyd Mnr Pl / Metro',43.67503,-79.55599,1,46852212
 14307,'14307','1447 Royal York Rd - Humbervale Residence',43.68643,-79.52746,1,46852215
 14309,'14309','Nunavut Rd - Horse Palace',43.63473,-79.41646,1,46852217
 14310,'14310','McCowan Rd @ Southdale Dr S',43.86503,-79.28409,1,46852239
@@ -7426,7 +7426,7 @@
 14493,'14493','Bayview Ave @ Nesbitt Dr',43.69414,-79.36604,2,46853451
 14494,'14494','550 Bayview Ave - Evergreen Brick Works',43.68384,-79.36485,1,46853452
 14496,'14496','Evans Ave @ Gamma St West',43.61267,-79.54061,1,46853454
-14507,'14507','270 Wilson Ave (No Frills)',43.73795,-79.43322,1,46854137
+14507,'14507','270 Wilson Ave - No Frills',43.73795,-79.43322,1,46854137
 14510,'14510','Wellness Way @ Armistice Dr - Wellspring Ctr',43.72360,-79.37862,1,46854161
 14513,'14513','Humberwood Blvd @ Morning Star Dr',43.72605,-79.62206,1,46854164
 14514,'14514','Humberwood Blvd @ Morning Star Dr',43.72627,-79.62233,1,46854165
@@ -7641,7 +7641,7 @@
 14848,'14848','Annette St @ Dundas St W W',43.66433,-79.45922,1,46857145
 14849,'14849','Martin Grv Rd @ Dewitt Rd',43.66902,-79.56061,1,46857146
 14854,'14854','Lk Shr Blvd W @ Pk Lawn Rd W',43.62176,-79.48226,2,46857172
-14859,'14859','Coxwell Sta @ Bus B:2',43.68397,-79.32298,1,46857177
+14859,'14859','Coxwell Station',43.68397,-79.32298,1,46857177
 14860,'14860','Murray Ross Pkwy @ Haynes Ave',43.76562,-79.49761,1,46857199
 14861,'14861','Murray Ross Pkwy @ Haynes Ave E',43.76553,-79.49755,2,46857200
 14866,'14866','Weston Rd @ Avon Cres',43.68111,-79.47637,1,46857205
@@ -7892,7 +7892,7 @@
 15581,'15581','Pioneer Vlg Sta Bus Bay 12',43.77678,-79.50861,1,46884170
 15583,'15583','The Esplanade @ Church St W',43.64713,-79.37365,1,46884172
 15584,'15584','Keele St @ North Park Dr',43.71107,-79.47847,1,46884173
-15585,'15585','1150 Victoria Pk Ave (No Frills)',43.70833,-79.29591,1,46884174
+15585,'15585','1150 Victoria Pk Ave - No Frills',43.70833,-79.29591,1,46884174
 15589,'15589','Erie St @ Rustic Rd',43.71757,-79.48134,1,46884178
 15590,'15590','840 Coxwell Ave - Michael Garron Hosp Medical Ctr',43.68995,-79.32644,1,46884200
 15591,'15591','McCowan Rd @ Percy Reesor St',43.90115,-79.29255,1,46884201
@@ -7903,7 +7903,7 @@
 15597,'15597','McCowan Rd @ Walkway To Snowden Cir - Centennial GO Sta',43.87501,-79.28656,1,46884207
 15599,'15599','Renforth Station',43.66361,-79.59048,1,46884209
 15601,'15601','338 Falstaff Ave - Casa Abruzzo',43.72061,-79.48304,1,46884883
-15602,'15602','North Park Plaza (Walmart)',43.70916,-79.47432,1,46884884
+15602,'15602','North Park Plaza - Walmart',43.70916,-79.47432,1,46884884
 15603,'15603','3050 Dufferin St - Caboto Ter',43.71296,-79.45525,2,46884885
 15604,'15604','3010 Dufferin St - Casa Del Zotto',43.71199,-79.45496,1,46884886
 15605,'15605','40 Playfair Ave - Villa Colombo',43.71053,-79.45658,2,46884887
@@ -8068,8 +8068,8 @@
 16006,'16006','Bloor St W @ Dufferin St W',43.65991,-79.43564,1,46908913
 16007,'16007','828 Kingston Rd - Gln Stewart Acres',43.68022,-79.29198,1,46908914
 16008,'16008','1091 Kingston Rd - Henley Gdns',43.68064,-79.28291,1,46908915
-16009,'16009','245 Dixon Rd (No Frills)',43.69627,-79.54462,1,46908916
-16010,'16010','170 Emmett Ave - W Pk Healthcare Ctr - Main Entra',43.68938,-79.50773,1,46908938
+16009,'16009','245 Dixon Rd - No Frills',43.69627,-79.54462,1,46908916
+16010,'16010','170 Emmett Ave - W Pk Healthcare Ctr - Main Entrance',43.68938,-79.50773,1,46908938
 16011,'16011','150 Emmett Ave - W Pk Long Term Care',43.68965,-79.50909,1,46908939
 16013,'16013','Steeles Ave E @ Ferrier St E',43.81843,-79.32926,1,46908941
 16014,'16014','Dundas St W @ Bloor St W',43.64292,-79.53270,1,46908942
